@@ -14,6 +14,9 @@ Lightweight, easy-to-use wrapper for Eitaa messenger API.
 pip install pyeitaa
 ```
 ---
+### How do I get a token?
+To get the token, go to the site: [Website](https://eitaayar.ir/)
+---
 
 ⚡ Quick Start
 
