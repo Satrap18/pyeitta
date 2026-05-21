@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+
+[project]
+name = "pyeitaa"
+version = "0.1.0"
+description = "A simple Python SDK for Eitaa API"
+readme = "README.md"
+requires-python = ">=3.8"
+
+authors = [
+    { name = "MohammadReza Karimi", email = "kreza6517@email.com" }
+]
+
+dependencies = [
+    "httpx>=0.24.0"
+]
+
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Development Status :: 3 - Alpha"
+]
+
+
+[project.urls]
+Homepage = "https://github.com/Satrap18/pyeitaa"
+Repository = "https://github.com/Satrap18/pyeitaa"
+Issues = "https://github.com/Satrap18/pyeitaa/issues"
+
+
+[tool.setuptools]
+packages = ["pyeitaa"]
